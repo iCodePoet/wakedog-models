@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "source": "https://github.com/iCodePoet/wakedog-models/tree/main/models/hey_claude",
+      "schemaVersion": 1,
+      "id": "hey_claude",
+      "displayName": "hey claude",
+      "language": "en",
+      "pipeline": "openwakeword-v1",
+      "file": {
+        "name": "hey_claude.onnx",
+        "sha256": "cc11db8b9e1fefd0dd8e1adf8bc11e71e8309c01b9da40253c6a7e45bb74a8ca",
+        "sizeBytes": 1898464,
+        "url": "https://raw.githubusercontent.com/iCodePoet/wakedog-models/36df760ec28ade23d5f54bd0d916bd34a5830e94/models/hey_claude/hey_claude.onnx"
+      },
+      "recommendedThreshold": 0.5,
+      "license": {
+        "id": "CC-BY-NC-SA-4.0",
+        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "nonCommercial": true
+      },
+      "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+      "quality": {
+        "grade": "fair",
+        "quiet": 0.838,
+        "noisy": 0.701,
+        "falseAlarms": 1,
+        "speechHours": 1.77,
+        "realVoices": null
+      }
+    },
+    {
+      "source": "https://github.com/iCodePoet/wakedog-models/tree/main/models/hey_claude_ko",
+      "schemaVersion": 1,
+      "id": "hey_claude_ko",
+      "displayName": "헤이 클로드",
+      "language": "ko",
+      "pipeline": "openwakeword-v1",
+      "file": {
+        "name": "hey_claude_ko.onnx",
+        "sha256": "5004091487146bf20c1249c2a9e04833a1a8ad4f45b78cd5e857f39701a1d345",
+        "sizeBytes": 1898464,
+        "url": "https://raw.githubusercontent.com/iCodePoet/wakedog-models/36df760ec28ade23d5f54bd0d916bd34a5830e94/models/hey_claude_ko/hey_claude_ko.onnx"
+      },
+      "recommendedThreshold": 0.5,
+      "license": {
+        "id": "CC-BY-NC-SA-4.0",
+        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "nonCommercial": true
+      },
+      "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+      "quality": {
+        "grade": "good",
+        "quiet": 0.929,
+        "noisy": 0.847,
+        "falseAlarms": 1,
+        "speechHours": 3.11,
+        "realVoices": null
+      }
+    }
+  ]
+}
