@@ -11,10 +11,10 @@ These are models for [WakeDog](https://github.com/iCodePoet/wakedog), an app tha
 ## Words
 
 <!-- models:start -->
-| Word | Language | Grade | Quiet | Noisy | False alarms | Real voices | License |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **hey claude**<br>[`hey_claude`](models/hey_claude) | en | 🟡 Fair | 84% | 70% | 1 in 1.8 h | Not tested | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| **헤이 클로드**<br>[`hey_claude_ko`](models/hey_claude_ko) | ko | 🟢 Good | 93% | 85% | 1 in 3.1 h | Not tested | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Word | Language | Grade | Quiet | Noisy | False alarms | Real voices | Shared by | License |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **hey claude**<br>[`hey_claude`](models/hey_claude) | en | 🟡 Fair | 84% | 70% | 1 in 1.8 h | Not tested | [@iCodePoet](https://github.com/iCodePoet) | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| **헤이 클로드**<br>[`hey_claude_ko`](models/hey_claude_ko) | ko | 🟢 Good | 93% | 85% | 1 in 3.1 h | Not tested | [@iCodePoet](https://github.com/iCodePoet) | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 <!-- models:end -->
 
 To use one, open its folder, download the `.onnx` file, and import it in the app. Set the word's sensitivity to the `recommendedThreshold` in the `.json` file next to it.

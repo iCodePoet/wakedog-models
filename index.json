@@ -22,6 +22,7 @@
         "nonCommercial": true
       },
       "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+      "contributor": "iCodePoet",
       "quality": {
         "grade": "fair",
         "quiet": 0.838,
@@ -52,6 +53,7 @@
         "nonCommercial": true
       },
       "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+      "contributor": "iCodePoet",
       "quality": {
         "grade": "good",
         "quiet": 0.929,
