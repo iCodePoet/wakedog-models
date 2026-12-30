@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "test": 1,
-  "sha256": "5004091487146bf20c1249c2a9e04833a1a8ad4f45b78cd5e857f39701a1d345",
+  "sha256": "95b04582107aab90a0392fdd1f0529630c7935ad3bdda0d7ed24fcf16b5bba91",
   "threshold": 0.5,
-  "clips": 196,
-  "quiet": 0.929,
-  "noisy": 0.847,
+  "clips": 194,
+  "quiet": 0.923,
+  "noisy": 0.851,
   "falseAlarms": 1,
   "speechHours": 3.11,
   "speechLanguages": [

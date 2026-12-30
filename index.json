@@ -10,24 +10,24 @@
       "pipeline": "openwakeword-v1",
       "file": {
         "name": "hey_claude.onnx",
-        "sha256": "cc11db8b9e1fefd0dd8e1adf8bc11e71e8309c01b9da40253c6a7e45bb74a8ca",
+        "sha256": "4a37090b0d382e1926f3f969e80a96c6e0c7559af33730eb47007c31340b71de",
         "sizeBytes": 1898464,
-        "url": "https://raw.githubusercontent.com/iCodePoet/wakedog-models/36df760ec28ade23d5f54bd0d916bd34a5830e94/models/hey_claude/hey_claude.onnx"
+        "url": "https://raw.githubusercontent.com/iCodePoet/wakedog-models/3a7ddae02b993761f7a0c63223a2829aadcee970/models/hey_claude/hey_claude.onnx"
       },
       "recommendedThreshold": 0.5,
       "license": {
-        "id": "CC-BY-NC-SA-4.0",
-        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-        "nonCommercial": true
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "nonCommercial": false
       },
-      "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+      "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: speech_embedding (Google, Apache 2.0). Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
       "contributor": "iCodePoet",
       "quality": {
         "grade": "fair",
-        "quiet": 0.838,
-        "noisy": 0.701,
-        "falseAlarms": 1,
+        "quiet": 0.89,
+        "noisy": 0.754,
+        "falseAlarms": 0,
         "speechHours": 1.77,
         "realVoices": null
       }
@@ -41,23 +41,23 @@
       "pipeline": "openwakeword-v1",
       "file": {
         "name": "hey_claude_ko.onnx",
-        "sha256": "5004091487146bf20c1249c2a9e04833a1a8ad4f45b78cd5e857f39701a1d345",
+        "sha256": "95b04582107aab90a0392fdd1f0529630c7935ad3bdda0d7ed24fcf16b5bba91",
         "sizeBytes": 1898464,
-        "url": "https://raw.githubusercontent.com/iCodePoet/wakedog-models/36df760ec28ade23d5f54bd0d916bd34a5830e94/models/hey_claude_ko/hey_claude_ko.onnx"
+        "url": "https://raw.githubusercontent.com/iCodePoet/wakedog-models/3a7ddae02b993761f7a0c63223a2829aadcee970/models/hey_claude_ko/hey_claude_ko.onnx"
       },
       "recommendedThreshold": 0.5,
       "license": {
-        "id": "CC-BY-NC-SA-4.0",
-        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
-        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-        "nonCommercial": true
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "nonCommercial": false
       },
-      "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+      "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: speech_embedding (Google, Apache 2.0). Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
       "contributor": "iCodePoet",
       "quality": {
         "grade": "good",
-        "quiet": 0.929,
-        "noisy": 0.847,
+        "quiet": 0.923,
+        "noisy": 0.851,
         "falseAlarms": 1,
         "speechHours": 3.11,
         "realVoices": null
