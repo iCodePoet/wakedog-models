@@ -1,0 +1,8 @@
+# The oldest ONNX Runtime that a WakeDog app uses, so that a model that passes here opens in all of them.
+onnxruntime==1.28.0
+onnx==1.24.0
+numpy==2.6.0
+# Only for measure.py
+scipy==1.18.1
+soundfile==0.14.0
+sherpa-onnx==2.0.4

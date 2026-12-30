@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hey_claude",
+  "displayName": "hey claude",
+  "language": "en",
+  "pipeline": "openwakeword-v1",
+  "file": {
+    "name": "hey_claude.onnx",
+    "sha256": "cc11db8b9e1fefd0dd8e1adf8bc11e71e8309c01b9da40253c6a7e45bb74a8ca",
+    "sizeBytes": 1898464
+  },
+  "recommendedThreshold": 0.5,
+  "license": {
+    "id": "CC-BY-NC-SA-4.0",
+    "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "nonCommercial": true
+  },
+  "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0)."
+}

@@ -1,0 +1,35 @@
+name: How well a model works
+description: Tell others how a wake word did with real voices
+title: "Tested: "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: hey_claude_ko
+    validations:
+      required: true
+  - type: input
+    id: heard
+    attributes:
+      label: How often did it hear the word?
+      placeholder: 17 of 20, 1 person
+    validations:
+      required: true
+  - type: input
+    id: alarms
+    attributes:
+      label: How often did it go off by mistake?
+      placeholder: 2 times in 5 hours, with the TV on
+  - type: input
+    id: device
+    attributes:
+      label: Device, distance and threshold
+      placeholder: Pixel 8, 2 m away, 0.5
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Please don't attach recordings of people.
