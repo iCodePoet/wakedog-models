@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problem with the app or the training tool
+    url: https://github.com/iCodePoet/wakedog/issues/new/choose
+    about: The apps and the training tool are in the WakeDog repository.

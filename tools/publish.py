@@ -56,15 +56,17 @@ def entries() -> list[dict]:
 
 
 def table(words: list[dict]) -> str:
-    rows = ["| Word | Language | Grade | Quiet | Noisy | False alarms | Real voices | License |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    rows = ["| Word | Language | Grade | Quiet | Noisy | False alarms | Real voices | Shared by | License |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for word in words:
         q, model_id = word["quality"], word["id"]
         share = ["–" if q[key] is None else f"{q[key]:.0%}" for key in ("quiet", "noisy")]
-        real = q["realVoices"]
+        real, who = q["realVoices"], word.get("contributor")
         rows.append(" | ".join([
             f"| **{word['displayName']}**<br>[`{model_id}`](models/{model_id})", word["language"], GRADES[q["grade"]], *share,
             f"{q['falseAlarms']} in {q['speechHours']:.1f} h",
             f"{real['heard']} of {real['said']}, {real['people']} {'person' if real['people'] == 1 else 'people'}" if real else "Not tested",
+            f"[@{who}](https://github.com/{who})" if who else "–",
             f"[{word['license']['id']}]({word['license']['url']}) |",
         ]))
     return "\n".join(rows)

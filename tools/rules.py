@@ -95,7 +95,7 @@ def read_manifest(folder: Path) -> dict:
     name = f"{folder.name}.json"
     m = fields(read_json(folder / name), name, {
         "schemaVersion", "id", "displayName", "language", "pipeline", "file", "recommendedThreshold", "license", "attribution",
-    }, {"source"})
+    }, {"source", "contributor"})
     need(m["schemaVersion"] == 1 and m["pipeline"] == "openwakeword-v1", f"{name}: schemaVersion must be 1 and pipeline openwakeword-v1")
     need(m["id"] == folder.name, f"{name}: id must be the same as the folder name, {folder.name}")
     shown = text(m["displayName"], "displayName", 40)
@@ -103,6 +103,9 @@ def read_manifest(folder: Path) -> dict:
     need(isinstance(m["language"], str) and re.fullmatch(r"[a-z]{2,3}(-[A-Z]{2})?", m["language"]), "language must be a code such as en, ko or pt-BR")
     need(is_number(m["recommendedThreshold"], 0.05, 0.99), "recommendedThreshold must be from 0.05 to 0.99")
     text(m["attribution"], "attribution", 500)
+    if "contributor" in m:
+        need(isinstance(m["contributor"], str) and re.fullmatch(r"[A-Za-z0-9](?:-?[A-Za-z0-9]){0,38}", m["contributor"]),
+             "contributor must be your GitHub name without the @. Leave the line out to stay unnamed")
     if "source" in m:
         need(re.fullmatch(r"https://[^\s<>\"]{1,300}", text(m["source"], "source", 308)), "source must be an https address")
 

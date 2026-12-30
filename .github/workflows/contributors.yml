@@ -1,0 +1,37 @@
+name: Contributors
+
+on:
+  push:
+    branches: [main]
+  # When a maintainer thanks someone for an issue. Everything else is picked up once a day.
+  issues:
+    types: [labeled, unlabeled]
+  schedule:
+    - cron: '43 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    name: Update the pictures in the README
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'issues' || github.event.label.name == 'thanks')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: contributors
+    permissions:
+      contents: write
+      issues: read
+    steps:
+      - uses: actions/checkout@v7
+      # Shared by both repositories, which have the same maintainer.
+      - uses: iCodePoet/wakedog/.github/actions/contributors@main
+      - name: Commit the change
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the contributors" README.md
+          git pull --rebase
+          git push

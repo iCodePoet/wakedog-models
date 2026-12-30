@@ -2,6 +2,8 @@
 
 You need a trained model and a GitHub account. Everything can be done in the browser.
 
+No model? [Ask for a word](https://github.com/iCodePoet/wakedog-models/issues/new?template=request.yml), or [say one of the shared words 20 times](https://github.com/iCodePoet/wakedog-models/issues/new?template=how-it-works.yml) and tell others how often it was heard. That helps just as much.
+
 ## 1. Make the model
 
 Use [WakeDog's training tool](https://github.com/iCodePoet/wakedog/tree/main/training). You type a word and get `<id>.onnx` and `<id>.json`. Models made with openWakeWord's own training work too, if you write the `.json` file yourself.
@@ -45,7 +47,18 @@ Save this as `<id>.tests.json` and change it to what you did:
 
 You don't have to measure anything else. The automatic test measures every model with the same voices and recordings and puts its numbers next to yours.
 
-## 4. Send it
+## 4. Add your name, if you like
+
+To be shown as the person who shared the model, add your GitHub name to `<id>.json`. Mind the comma after the line before it:
+
+```json
+  "attribution": "Trained with WakeDog. …",
+  "contributor": "octocat"
+```
+
+The table, the list in the apps and the [contributors](README.md#contributors) then show it. Without that line, no name is shown there. Your GitHub name stays visible in the pull request either way.
+
+## 5. Send it
 
 Put the three files in one folder named after the id:
 
@@ -65,7 +78,8 @@ The checks start once a maintainer allows them. They take about 10 minutes and s
 - **No voices without consent.** Don't train on recordings of people who didn't agree to it, and don't upload recordings here.
 - **Names.** You can use a product's name if that is the word people say. Don't suggest that its owner made or approved the model. Add "Unofficial model, not affiliated with …" to `attribution`.
 - **No insults, slurs or sexual words,** and no everyday words or names meant to set off other people's devices.
-- **Nothing private.** Everything here is public for good, including your GitHub name. To be credited, put the name you want to show in `attribution`. The checks refuse email addresses and folder paths in the files.
+- **Nothing private.** Everything here is public for good, including your GitHub name. The checks refuse email addresses and folder paths in the files.
+- **Only your own name.** `contributor` has to be the GitHub account that sends the pull request.
 - **Good enough to be useful.** At least 50% heard in the quiet test, and at most 3 false alarms per hour.
 - **One model for each pull request.** To replace a model, use the same id. Only the person who shared it or a maintainer can do that. Otherwise add yours under a new id.
 
@@ -92,6 +106,9 @@ The checks can't judge these, so look at them before merging:
 1. The pull request only adds or changes one folder in `models/`. A change to `tools/` or `.github/` belongs in its own pull request, because it can switch the checks off.
 2. The word, the name and the attribution follow the rules above.
 3. A replacement comes from the person who shared the model.
-4. The measured numbers are in the summary of the "Measure new models" check, and the reported ones are believable next to them.
+4. `contributor`, if there is one, is the person who opened the pull request.
+5. The measured numbers are in the summary of the "Measure new models" check, and the reported ones are believable next to them.
 
 To take a model down, delete its folder. It leaves the list a few minutes later. The file stays in the Git history, so for a legal request, ask GitHub Support to remove it there too.
+
+To thank someone for an issue, such as a test with real voices, give it the label `thanks`. Their picture appears in both READMEs, unless they left the box in the form empty.

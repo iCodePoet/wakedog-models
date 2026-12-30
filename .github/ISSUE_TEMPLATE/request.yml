@@ -1,0 +1,30 @@
+name: Ask for a wake word
+description: Say which word you would like, and someone may make it
+title: "Word: "
+labels: [word request]
+body:
+  - type: input
+    id: word
+    attributes:
+      label: Word
+      description: Two words, or at least three syllables, work best.
+      placeholder: hey computer
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Which language is it spoken in?
+      placeholder: English
+    validations:
+      required: true
+  - type: input
+    id: sound
+    attributes:
+      label: How does it sound?
+      description: Only if the spelling doesn't make it clear. Write it the way it is said.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: For example, what you would use it for, or whether you could test it with your own voice.

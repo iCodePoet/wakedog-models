@@ -16,5 +16,6 @@
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "nonCommercial": true
   },
-  "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0)."
+  "attribution": "Unofficial model, not affiliated with or endorsed by Anthropic. Trained with WakeDog. Embeddings: openWakeWord (David Scripka) and Google. Voice: Supertonic 3 (Supertone). Real speech: FLEURS (Google, CC BY 4.0). Noise: Speech Commands (Google, CC BY 4.0).",
+  "contributor": "iCodePoet"
 }

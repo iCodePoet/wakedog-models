@@ -1,6 +1,10 @@
 # WakeDog models
 
-**Wake words that people made and shared.** Pick one below, or [add your own](CONTRIBUTING.md).
+[![Checks](https://github.com/iCodePoet/wakedog-models/actions/workflows/models.yml/badge.svg?branch=main)](https://github.com/iCodePoet/wakedog-models/actions/workflows/models.yml?query=branch%3Amain)
+[![Words](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FiCodePoet%2Fwakedog-models%2Fmain%2Findex.json&query=%24.words.length&label=words&color=blue)](#words)
+[![Pull requests welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+
+**Wake words that people made and shared.** Pick one below, [add your own](CONTRIBUTING.md), or [ask for a word](https://github.com/iCodePoet/wakedog-models/issues/new?template=request.yml).
 
 These are models for [WakeDog](https://github.com/iCodePoet/wakedog), an app that waits for a word you choose, on Android, macOS, Windows and Linux. They also work in anything else that runs [openWakeWord](https://github.com/dscripka/openWakeWord) models in ONNX format.
 
@@ -57,7 +61,7 @@ The names say what a model listens for, and nothing more. The models are not mad
 https://raw.githubusercontent.com/iCodePoet/wakedog-models/main/index.json
 ```
 
-The manifest is described in [WakeDog's spec](https://github.com/iCodePoet/wakedog/blob/main/spec/README.md#model-manifest). This list adds `quality`:
+The manifest is described in [WakeDog's spec](https://github.com/iCodePoet/wakedog/blob/main/spec/README.md#model-manifest). `contributor` is the GitHub name of the person who shared the model, if they wanted it shown. This list adds `quality`:
 
 | Field | Meaning |
 | --- | --- |
@@ -65,3 +69,12 @@ The manifest is described in [WakeDog's spec](https://github.com/iCodePoet/waked
 | `quiet`, `noisy` | Share of recordings heard, from 0 to 1, or `null` if not measured |
 | `falseAlarms`, `speechHours` | False alarms in that many hours of speech |
 | `realVoices` | `people`, `said` and `heard`, as reported by the contributor, or `null` |
+
+## Contributors
+
+Thank you to everyone who has shared a wake word, tested one with their own voice or worked on [WakeDog](https://github.com/iCodePoet/wakedog):
+
+<!-- contributors:start -->
+<a href="https://github.com/iCodePoet"><img src="https://avatars.githubusercontent.com/u/29420674?s=128&amp;v=4" width="64" height="64" alt="iCodePoet" title="iCodePoet"></a>
+<a href="https://github.com/iCodePoet/wakedog/blob/main/CONTRIBUTING.md"><img src="https://raw.githubusercontent.com/iCodePoet/wakedog/main/assets/contributors/you.svg" width="64" height="64" alt="You?" title="You?"></a>
+<!-- contributors:end -->

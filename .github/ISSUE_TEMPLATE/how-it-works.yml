@@ -1,6 +1,7 @@
 name: How well a model works
 description: Tell others how a wake word did with real voices
 title: "Tested: "
+labels: [voice test]
 body:
   - type: input
     id: model
@@ -33,3 +34,9 @@ body:
     attributes:
       label: Anything else
       description: Please don't attach recordings of people.
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Credit
+      options:
+        - label: Show my GitHub picture with the contributors in the README
