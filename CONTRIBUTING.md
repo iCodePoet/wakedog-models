@@ -74,7 +74,7 @@ The checks start once a maintainer allows them. They take about 10 minutes and s
 
 ## Rules
 
-- **Only share what you may share.** You made the model, or its license allows sharing. The voices and recordings it was trained on allow it too. Models from WakeDog's training tool are CC BY-NC-SA 4.0, and their manifest already says so.
+- **Only share what you may share.** You made the model, or its license allows sharing. The voices and recordings it was trained on allow it too. WakeDog's training tool marks its models as Apache 2.0. Models that it marked CC BY-NC-SA 4.0 keep that license: train again to get one under Apache 2.0.
 - **No voices without consent.** Don't train on recordings of people who didn't agree to it, and don't upload recordings here.
 - **Names.** You can use a product's name if that is the word people say. Don't suggest that its owner made or approved the model. Add "Unofficial model, not affiliated with …" to `attribution`.
 - **No insults, slurs or sexual words,** and no everyday words or names meant to set off other people's devices.

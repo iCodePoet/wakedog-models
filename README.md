@@ -49,7 +49,7 @@ Every model is checked automatically before it is listed: it has to be a single 
 
 ## Licenses
 
-Each model has its own license, shown in the table and in its folder. **Most are for non-commercial use only.** Every model also needs openWakeWord's two shared models, which WakeDog treats as [non-commercial too](https://github.com/iCodePoet/wakedog/blob/main/spec/README.md#model-licenses). The scripts in this repository are under the [Apache License 2.0](LICENSE).
+Each model has its own license, shown in the table and in its folder. Some are for non-commercial use only, so check before you use one in a product. Every model also needs two shared models. Those that [come with WakeDog](https://github.com/iCodePoet/wakedog/blob/main/spec/models/README.md) are under Apache 2.0. openWakeWord lists its own as CC BY-NC-SA 4.0. The scripts in this repository are under the [Apache License 2.0](LICENSE).
 
 The names say what a model listens for, and nothing more. The models are not made, approved or endorsed by the owners of any product or company whose name they contain. If you own a name, a voice or data used here and want a model removed, [open an issue](https://github.com/iCodePoet/wakedog-models/issues/new?template=remove.yml).
 

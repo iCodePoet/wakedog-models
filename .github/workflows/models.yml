@@ -17,7 +17,7 @@ concurrency:
 
 env:
   # The version of WakeDog whose test voices and detection steps are used.
-  WAKEDOG_COMMIT: 6f651017de65b7d3b8ea38ab574c3c15c5637ec6
+  WAKEDOG_COMMIT: d918f4b74c46bc2624a5baab046bde90b7d1ecb3
 
 jobs:
   check:
